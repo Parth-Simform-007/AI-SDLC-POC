@@ -1,0 +1,53 @@
+# Node.js / npm
+node_modules/
+npm-debug.log*
+yarn-error.log*
+*.tgz
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+*.js
+*.d.ts
+*.js.map
+.tsc/
+
+# TypeScript
+*.ts.bak
+tsconfig.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# NestJS / Runtime
+.env
+.env.local
+.env.*.local
+*.log
+logs/
+
+# Testing
+coverage/
+.nyc_output/
+test-results/
+
+# Development
+tmp/
+temp/
+.cache/
+
+# Specification framework
+.specify/
+specs/
+
+# Project-specific
+ai-task-api/
